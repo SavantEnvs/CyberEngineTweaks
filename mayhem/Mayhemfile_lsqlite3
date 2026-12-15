@@ -1,0 +1,11 @@
+project: savantenvs/CyberEngineTweaks
+target: lsqlite3
+
+cmds:
+  - cmd: /mayhem/fuzz_lsqlite3
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lsqlite3/testsuite

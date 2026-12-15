@@ -1,0 +1,11 @@
+project: savantenvs/CyberEngineTweaks
+target: textprocessor
+
+cmds:
+  - cmd: /mayhem/fuzz_textprocessor
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/textprocessor/testsuite

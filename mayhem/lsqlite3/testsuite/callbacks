@@ -1,0 +1,1 @@
+SELECT f(a), f(b, c), agg(a, b) FROM t GROUP BY b COLLATE c ORDER BY b COLLATE c
